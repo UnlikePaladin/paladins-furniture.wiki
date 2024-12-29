@@ -4,7 +4,7 @@ Kitchen Counters are not only decorative but also serve as a surface for some of
 
 ![Kitchen Counters](https://github.com/UnlikePaladin/paladins-furniture/blob/architectury-1.17.1/docs/kitchen_counters_wiki.png)
 
-There are also these "filler" counters which lack a top and side which are useful for walls.
+There are also these "filler" counters which lack a top and side which are useful for walls. If the Cooking For Blockheads mod is installed, the Counters and Filler counters all serve as valid connector blocks for a kitchen.
 
 ![Kitchen Example](https://github.com/UnlikePaladin/paladins-furniture/blob/architectury-1.17.1/docs/kitchen_counters_example_wiki.png)
 
