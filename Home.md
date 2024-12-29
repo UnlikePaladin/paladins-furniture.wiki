@@ -1,0 +1,8 @@
+<p align="center">
+  <img alt="Paladin's Furniture Mod Banner" height="400" src="https://cdn.jsdelivr.net/gh/UnlikePaladin/paladins-furniture@architectury-1.17.1/docs/banner.png?raw=true">
+</p>
+
+<p align="center">
+ <h2> Welcome to the Paladin's Furniture Wiki! Your how to on how to use the mod!</h2>
+ <b> This wiki will show you how to craft and use the different pieces of furniture in the mod. Check the sidebar for information on the different pieces of furniture.</b>
+</p>
