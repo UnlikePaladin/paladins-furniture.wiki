@@ -8,3 +8,5 @@
 </p>
 
 ![kitchen_counters_example_2_wiki](https://github.com/user-attachments/assets/ca96e4d0-321e-4310-ac58-70797f928d33)
+
+_Complementary Shaders V4.5 was the shader used on all images shown on the wiki_
