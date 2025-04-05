@@ -1,6 +1,6 @@
 # Usage
 
-The shower is mostly for decoration, to turn the head on, you can right click on it. Or connect it to a shower handle. To link them, place the head down, then right click on it with the handle, once you've placed the handle down it will be connected. There are also some shower towels in the all the vanilla colors.
+The shower is mostly for decoration, to turn the head on, you can right click on it. Or connect it to a shower handle. To connect it to a handle, first place the head down, then right click on it with the handle, after that once you've placed the handle down it will be connected. There are also some shower towels in all of vanilla's colors.
 
 ![Shower](https://github.com/UnlikePaladin/paladins-furniture/blob/architectury-1.17.1/docs/shower_wiki.png)
 
